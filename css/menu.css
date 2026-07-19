@@ -1,0 +1,881 @@
+/* =====================================
+   CONFIGURAÇÕES GERAIS
+===================================== */
+
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+
+}
+
+
+
+:root {
+
+
+    --background:
+        #080b12;
+
+
+    --card:
+        rgba(255,255,255,0.08);
+
+
+    --text:
+        #ffffff;
+
+
+    --secondary:
+        rgba(255,255,255,0.65);
+
+
+    --blue:
+        #008cff;
+
+
+    --blue-light:
+        #00c6ff;
+
+
+}
+
+
+
+
+body {
+
+
+    min-height: 100vh;
+
+    background:
+
+        radial-gradient(
+            circle at top,
+            #101b32,
+            var(--background)
+        );
+
+
+    color: var(--text);
+
+    transition: .4s;
+
+
+}
+
+
+
+/* =====================================
+   NAVBAR
+===================================== */
+
+
+.navbar-custom {
+
+
+    width: 100%;
+
+    height: 80px;
+
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+
+    padding:
+
+        0 6%;
+
+
+
+    background:
+
+        rgba(0,0,0,0.45);
+
+
+
+    backdrop-filter:
+
+        blur(15px);
+
+
+
+    border-bottom:
+
+        1px solid rgba(255,255,255,0.1);
+
+
+    position:relative;
+
+    z-index:10;
+
+}
+
+
+
+.brand {
+
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+
+
+.brand img {
+
+
+    width:55px;
+
+    height:55px;
+
+    object-fit:contain;
+
+
+}
+
+
+
+.brand h2 {
+
+
+    color:white;
+
+    font-size:24px;
+
+    font-weight:700;
+
+
+}
+
+
+
+.brand h2 span {
+
+
+    color:var(--blue-light);
+
+
+}
+
+
+
+/* Links */
+
+
+.nav-links {
+
+
+    display:flex;
+
+    align-items:center;
+
+    gap:30px;
+
+
+}
+
+
+
+.nav-links a {
+
+
+    color:white;
+
+    text-decoration:none;
+
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+
+    font-size:15px;
+
+
+    transition:.3s;
+
+
+}
+
+
+
+.nav-links a:hover {
+
+
+    color:var(--blue-light);
+
+
+    transform:
+
+        translateY(-2px);
+
+
+}
+
+
+
+.theme-button {
+
+
+    width:42px;
+
+    height:42px;
+
+
+    border-radius:50%;
+
+
+    border:none;
+
+
+    background:
+
+        rgba(255,255,255,0.12);
+
+
+    color:white;
+
+
+    cursor:pointer;
+
+
+    transition:.3s;
+
+
+}
+
+
+
+.theme-button:hover {
+
+
+    background:var(--blue);
+
+
+    transform:rotate(15deg);
+
+
+}
+
+
+
+
+.menu-toggle {
+
+
+    display:none;
+
+
+    background:none;
+
+    border:none;
+
+
+    color:white;
+
+
+    font-size:35px;
+
+
+}
+
+
+
+
+
+/* =====================================
+   CONTAINER DASHBOARD
+===================================== */
+
+
+.dashboard-container {
+
+
+    width:90%;
+
+    max-width:1200px;
+
+
+    margin:
+
+        60px auto;
+
+
+
+}
+
+
+
+
+/* =====================================
+   TEXTO INICIAL
+===================================== */
+
+
+.welcome {
+
+
+    animation:
+
+        aparecer .8s ease;
+
+
+}
+
+
+
+.welcome h1 {
+
+
+    font-size:42px;
+
+    font-weight:700;
+
+
+}
+
+
+
+.welcome span {
+
+
+    color:var(--blue-light);
+
+
+}
+
+
+
+.welcome p {
+
+
+    margin-top:15px;
+
+
+    color:var(--secondary);
+
+
+    max-width:650px;
+
+
+}
+
+
+
+
+
+@keyframes aparecer {
+
+
+    from {
+
+        opacity:0;
+
+        transform:
+
+            translateY(30px);
+
+    }
+
+
+    to {
+
+        opacity:1;
+
+        transform:
+
+            translateY(0);
+
+    }
+
+
+}
+
+
+
+
+/* =====================================
+   CARDS
+===================================== */
+
+
+.dashboard-cards {
+
+
+    display:grid;
+
+
+    grid-template-columns:
+
+        repeat(2,1fr);
+
+
+    gap:35px;
+
+
+    margin-top:50px;
+
+
+}
+
+
+
+
+.dashboard-card {
+
+
+    padding:35px;
+
+
+    background:
+
+        var(--card);
+
+
+
+    backdrop-filter:
+
+        blur(15px);
+
+
+
+    border-radius:25px;
+
+
+
+    border:
+
+        1px solid rgba(255,255,255,0.12);
+
+
+
+    box-shadow:
+
+        0 20px 40px rgba(0,0,0,.35);
+
+
+
+    transition:.4s;
+
+
+    animation:
+
+        aparecer .9s ease;
+
+
+}
+
+
+
+.dashboard-card:hover {
+
+
+    transform:
+
+        translateY(-10px);
+
+
+    border-color:
+
+        var(--blue);
+
+
+}
+
+
+
+
+.icon-box {
+
+
+    width:90px;
+
+    height:90px;
+
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+
+    border-radius:20px;
+
+
+
+    background:
+
+        rgba(0,140,255,.15);
+
+
+
+    margin-bottom:25px;
+
+
+}
+
+
+
+.icon-box img {
+
+
+    width:60px;
+
+    height:60px;
+
+
+}
+
+
+
+
+.dashboard-card h3 {
+
+
+    font-size:26px;
+
+
+}
+
+
+
+.dashboard-card p {
+
+
+    color:var(--secondary);
+
+
+    margin:
+
+        15px 0 25px;
+
+
+}
+
+
+
+
+
+/* =====================================
+   BOTÃO
+===================================== */
+
+
+.action-button {
+
+
+    display:inline-flex;
+
+
+    align-items:center;
+
+    gap:10px;
+
+
+    padding:
+
+        13px 25px;
+
+
+    border-radius:15px;
+
+
+    background:
+
+        linear-gradient(
+            135deg,
+            var(--blue),
+            var(--blue-light)
+        );
+
+
+
+    color:white;
+
+
+    text-decoration:none;
+
+
+    font-weight:600;
+
+
+    transition:.3s;
+
+
+}
+
+
+
+.action-button:hover {
+
+
+    color:white;
+
+
+    transform:
+
+        translateX(5px);
+
+
+}
+
+
+
+
+
+/* =====================================
+   RESPONSIVIDADE
+===================================== */
+
+
+@media(max-width:800px){
+
+
+    .menu-toggle {
+
+        display:block;
+
+    }
+
+
+
+    .nav-links {
+
+
+        position:absolute;
+
+
+        top:80px;
+
+        right:0;
+
+
+        width:250px;
+
+
+        padding:25px;
+
+
+        flex-direction:column;
+
+
+        background:#080b12;
+
+
+        transform:
+
+            translateX(100%);
+
+
+        transition:.4s;
+
+
+    }
+
+
+
+    .nav-links.active {
+
+
+        transform:
+
+            translateX(0);
+
+
+    }
+
+
+
+    .dashboard-cards {
+
+
+        grid-template-columns:
+
+            1fr;
+
+
+    }
+
+
+
+    .welcome h1 {
+
+
+        font-size:30px;
+
+
+    }
+
+    /* =====================================
+   TEMA CLARO
+===================================== */
+
+
+body.light-mode {
+
+
+    --background:#f2f5f9;
+
+    --card:
+        rgba(255,255,255,0.75);
+
+
+    --text:#111827;
+
+
+    --secondary:#4b5563;
+
+
+}
+
+
+
+body.light-mode {
+
+
+    background:
+
+        linear-gradient(
+            135deg,
+            #ffffff,
+            #dbeafe
+        );
+
+
+}
+
+
+
+body.light-mode .navbar-custom {
+
+
+    background:
+
+        rgba(255,255,255,0.65);
+
+
+
+    border-bottom:
+
+        1px solid rgba(0,0,0,0.1);
+
+
+}
+
+
+
+body.light-mode .brand h2,
+body.light-mode .nav-links a,
+body.light-mode .theme-button {
+
+
+    color:#111827;
+
+
+}
+
+
+
+body.light-mode .dashboard-card {
+
+
+    border:
+
+        1px solid rgba(0,0,0,0.08);
+
+
+
+}
+
+
+
+body.light-mode .theme-button {
+
+
+    background:
+
+        rgba(0,0,0,0.08);
+
+
+}
+
+}
+
+    /* =====================================
+   CORREÇÃO TEMA CLARO - MENU
+===================================== */
+
+
+body.light-mode .brand h2,
+body.light-mode .nav-links a {
+
+
+    color:var(--text);
+
+
+}
+
+
+
+body.light-mode .theme-button {
+
+
+    color:var(--text);
+
+
+    background:
+
+    rgba(0,0,0,.08);
+
+
+
+}
+
+
+
+body.light-mode .welcome h1 {
+
+
+    color:var(--text);
+
+
+}
+
+
+
+body.light-mode .welcome p {
+
+
+    color:var(--text-secondary);
+
+
+}
+
+
+
+body.light-mode .dashboard-card h3 {
+
+
+    color:var(--text);
+
+
+}
+

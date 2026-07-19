@@ -1,0 +1,633 @@
+/* =====================================
+   AUTO CATALOG
+   DESIGN REFINEMENT SYSTEM
+===================================== */
+
+
+/* =====================================
+   TIPOGRAFIA GLOBAL
+===================================== */
+
+
+@import url(
+'https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap'
+);
+
+
+
+body {
+
+
+    font-family:'Inter', sans-serif;
+
+
+    letter-spacing:.2px;
+
+
+    overflow-x:hidden;
+
+
+}
+
+
+
+
+
+
+/* =====================================
+   SELEÇÃO DE TEXTO
+===================================== */
+
+
+::selection {
+
+
+    background:
+
+    rgba(0,140,255,.35);
+
+
+    color:white;
+
+
+}
+
+
+
+
+
+
+
+/* =====================================
+   SCROLLBAR PREMIUM
+===================================== */
+
+
+::-webkit-scrollbar {
+
+
+    width:10px;
+
+
+}
+
+
+
+::-webkit-scrollbar-track {
+
+
+    background:#080b12;
+
+
+}
+
+
+
+::-webkit-scrollbar-thumb {
+
+
+    background:
+
+    linear-gradient(
+        180deg,
+        #008cff,
+        #00c6ff
+    );
+
+
+
+    border-radius:20px;
+
+
+}
+
+
+
+
+
+
+
+
+/* =====================================
+   TRANSIÇÕES GERAIS
+===================================== */
+
+
+a,
+button,
+.card,
+.vehicle-card,
+.dashboard-card,
+.spec-card {
+
+
+    transition:
+
+    transform .3s ease,
+    box-shadow .3s ease,
+    background .3s ease,
+    border .3s ease;
+
+
+}
+
+
+
+
+
+
+
+
+/* =====================================
+   NAVBAR REFINADA
+===================================== */
+
+
+.navbar-custom {
+
+
+    position:sticky;
+
+
+    top:0;
+
+
+    z-index:1000;
+
+
+
+    backdrop-filter:
+
+    blur(20px);
+
+
+
+}
+
+
+
+.navbar-custom::after {
+
+
+    content:"";
+
+
+    position:absolute;
+
+
+    bottom:0;
+
+
+    left:5%;
+
+
+    width:90%;
+
+
+    height:1px;
+
+
+
+    background:
+
+    linear-gradient(
+        90deg,
+        transparent,
+        rgba(0,140,255,.7),
+        transparent
+    );
+
+
+
+}
+
+
+
+
+
+
+
+.brand img {
+
+
+    filter:
+
+    drop-shadow(
+        0 0 15px rgba(0,140,255,.5)
+    );
+
+
+
+}
+
+
+
+.brand h2 {
+
+
+    font-weight:800;
+
+
+    letter-spacing:-.5px;
+
+
+}
+
+
+
+
+
+
+
+/* =====================================
+   BOTÕES MODERNOS
+===================================== */
+
+
+button,
+.action-button,
+.details-button,
+.back-button {
+
+
+    position:relative;
+
+
+    overflow:hidden;
+
+
+}
+
+
+
+
+
+
+button::before,
+.action-button::before,
+.details-button::before,
+.back-button::before {
+
+
+    content:"";
+
+
+    position:absolute;
+
+
+    top:0;
+
+
+    left:-100%;
+
+
+    width:100%;
+
+
+    height:100%;
+
+
+
+    background:
+
+    linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,.25),
+        transparent
+    );
+
+
+
+    transition:.5s;
+
+
+}
+
+
+
+
+
+button:hover::before,
+.action-button:hover::before,
+.details-button:hover::before,
+.back-button:hover::before {
+
+
+    left:100%;
+
+
+}
+
+
+
+
+
+
+
+
+/* =====================================
+   CARDS PREMIUM
+===================================== */
+
+
+.vehicle-card,
+.dashboard-card,
+.spec-card,
+.stat-card,
+.info-card,
+.developer-card {
+
+
+    position:relative;
+
+
+    overflow:hidden;
+
+
+}
+
+
+
+
+
+.vehicle-card::before,
+.dashboard-card::before,
+.spec-card::before,
+.stat-card::before {
+
+
+    content:"";
+
+
+    position:absolute;
+
+
+    inset:0;
+
+
+
+    background:
+
+    linear-gradient(
+        135deg,
+        rgba(255,255,255,.08),
+        transparent
+    );
+
+
+
+    opacity:0;
+
+
+    transition:.4s;
+
+
+}
+
+
+
+.vehicle-card:hover::before,
+.dashboard-card:hover::before,
+.spec-card:hover::before,
+.stat-card:hover::before {
+
+
+    opacity:1;
+
+
+}
+
+
+
+
+
+
+
+/* =====================================
+   TITULOS
+===================================== */
+
+
+h1,
+h2 {
+
+
+    letter-spacing:-1px;
+
+
+}
+
+
+
+
+h1 {
+
+
+    font-weight:800;
+
+
+}
+
+
+
+
+
+/* =====================================
+   IMAGENS
+===================================== */
+
+
+img {
+
+
+    user-select:none;
+
+
+}
+
+
+
+
+
+
+
+.vehicle-image img,
+.vehicle-image-box img {
+
+
+    filter:
+
+    saturate(1.05)
+    contrast(1.05);
+
+
+
+}
+
+
+
+
+
+
+
+/* =====================================
+   INPUTS LOGIN
+===================================== */
+
+
+input {
+
+
+    border-radius:14px!important;
+
+
+}
+
+
+
+input:focus {
+
+
+    transform:
+
+    translateY(-2px);
+
+
+    box-shadow:
+
+    0 0 0 4px rgba(0,140,255,.18)!important;
+
+
+}
+
+
+
+
+
+
+
+/* =====================================
+   ANIMAÇÃO DE ENTRADA
+===================================== */
+
+
+.fade-page {
+
+
+    animation:
+
+    pageEnter .6s ease;
+
+
+}
+
+
+
+@keyframes pageEnter {
+
+
+    from {
+
+
+        opacity:0;
+
+
+        transform:
+
+        translateY(20px);
+
+
+    }
+
+
+
+    to {
+
+
+        opacity:1;
+
+
+        transform:
+
+        translateY(0);
+
+
+    }
+
+
+}
+
+
+
+
+
+
+
+/* =====================================
+   EFEITO GLOW AZUL
+===================================== */
+
+
+.brand span,
+.catalog-header span,
+.about-header span {
+
+
+    text-shadow:
+
+    0 0 20px rgba(0,198,255,.5);
+
+
+}
+
+
+
+
+
+
+
+
+/* =====================================
+   MOBILE REFINADO
+===================================== */
+
+
+@media(max-width:700px){
+
+
+
+    h1 {
+
+
+        letter-spacing:-.5px;
+
+
+    }
+
+
+
+
+    .navbar-custom {
+
+
+        padding:
+
+        0 20px;
+
+
+    }
+
+
+
+
+    .brand h2 {
+
+
+        font-size:20px;
+
+
+    }
+
+
+}

@@ -1,0 +1,564 @@
+/* ================================
+   CONFIGURAÇÕES GERAIS
+================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+body {
+
+    min-height: 100vh;
+    overflow: hidden;
+
+}
+
+
+
+/* ================================
+   CONTAINER PRINCIPAL
+================================ */
+
+
+.login-container {
+
+    min-height: 100vh;
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+
+    background-image: url("../img/background.jpg");
+    background-size: cover;
+    background-position: center;
+
+}
+
+
+
+/* Camada escura sobre a imagem */
+
+.background-overlay {
+
+    position: absolute;
+
+    width: 100%;
+    height: 100%;
+
+    background:
+        linear-gradient(
+            rgba(0,0,0,0.75),
+            rgba(0,0,0,0.85)
+        );
+
+}
+
+
+
+/* ================================
+   CARD LOGIN
+================================ */
+
+
+.login-card {
+
+    width: 420px;
+
+    padding: 45px 40px;
+
+    position: relative;
+    z-index: 2;
+
+
+    background:
+
+        rgba(255,255,255,0.08);
+
+
+    backdrop-filter: blur(15px);
+
+
+    border-radius: 25px;
+
+
+    border:
+
+        1px solid rgba(255,255,255,0.18);
+
+
+
+    box-shadow:
+
+        0 25px 50px rgba(0,0,0,0.45);
+
+
+
+    animation:
+
+        aparecer 0.8s ease;
+
+}
+
+
+
+/* Animação inicial */
+
+@keyframes aparecer {
+
+
+    from {
+
+        opacity: 0;
+
+        transform:
+
+            translateY(40px);
+
+    }
+
+
+    to {
+
+        opacity: 1;
+
+        transform:
+
+            translateY(0);
+
+    }
+
+
+}
+
+
+
+/* ================================
+   ÁREA DA MARCA
+================================ */
+
+
+.brand-area {
+
+    text-align: center;
+
+    color: white;
+
+    margin-bottom: 35px;
+
+}
+
+
+
+.logo {
+
+    width: 90px;
+
+    height: 90px;
+
+    object-fit: contain;
+
+    margin-bottom: 15px;
+
+}
+
+
+
+.brand-area h1 {
+
+    font-size: 32px;
+
+    font-weight: 700;
+
+    letter-spacing: 1px;
+
+}
+
+
+
+.brand-area h1 span {
+
+    color: #ff3c00;
+
+}
+
+
+
+.brand-area p {
+
+    font-size: 14px;
+
+    color: rgba(255,255,255,0.75);
+
+}
+
+
+
+/* ================================
+   CAMPOS
+================================ */
+
+
+.input-group-custom {
+
+    width: 100%;
+
+    height: 55px;
+
+    display: flex;
+
+    align-items: center;
+
+
+    background:
+
+        rgba(255,255,255,0.12);
+
+
+    border-radius: 15px;
+
+
+    margin-bottom: 18px;
+
+
+    padding: 0 18px;
+
+
+    transition: .3s;
+
+
+    border:
+
+        1px solid transparent;
+
+}
+
+
+
+.input-group-custom:hover {
+
+
+    background:
+
+        rgba(255,255,255,0.18);
+
+}
+
+
+
+.input-group-custom:focus-within {
+
+
+    border-color:
+
+        #ff3c00;
+
+
+    box-shadow:
+
+        0 0 15px rgba(255,60,0,0.4);
+
+}
+
+
+
+.input-group-custom img {
+
+
+    width: 25px;
+
+    height: 25px;
+
+    object-fit: contain;
+
+    margin-right: 15px;
+
+}
+
+
+
+.input-group-custom i {
+
+
+    color:white;
+
+    font-size:22px;
+
+    margin-right:15px;
+
+}
+
+
+
+.input-group-custom input {
+
+
+    width:100%;
+
+    height:100%;
+
+
+    background:none;
+
+    border:none;
+
+    outline:none;
+
+
+    color:white;
+
+
+    font-size:15px;
+
+}
+
+
+
+.input-group-custom input::placeholder {
+
+
+    color:
+
+    rgba(255,255,255,0.65);
+
+}
+
+
+
+/* ================================
+   OPÇÕES
+================================ */
+
+
+.login-options {
+
+
+    color:white;
+
+    font-size:13px;
+
+    margin-bottom:20px;
+
+}
+
+
+
+.login-options input {
+
+
+    margin-right:7px;
+
+}
+
+
+
+/* ================================
+   MENSAGEM
+================================ */
+
+
+.message {
+
+
+    text-align:center;
+
+    min-height:25px;
+
+    color:#ff6b6b;
+
+    font-size:14px;
+
+    margin-bottom:10px;
+
+}
+
+
+
+/* ================================
+   BOTÕES
+================================ */
+
+
+.buttons {
+
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+
+
+.btn-login {
+
+
+    height:52px;
+
+    border:none;
+
+    border-radius:15px;
+
+
+    background:
+
+        linear-gradient(
+            135deg,
+            #ff3c00,
+            #ff8800
+        );
+
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:600;
+
+
+    cursor:pointer;
+
+
+    transition:.3s;
+
+
+}
+
+
+
+.btn-login:hover {
+
+
+    transform:
+
+        translateY(-3px);
+
+
+    box-shadow:
+
+        0 10px 25px rgba(255,60,0,0.45);
+
+}
+
+
+
+.btn-clear {
+
+
+    height:48px;
+
+
+    border-radius:15px;
+
+
+    border:
+
+        1px solid rgba(255,255,255,0.4);
+
+
+
+    background:
+
+        transparent;
+
+
+    color:white;
+
+
+    transition:.3s;
+
+
+}
+
+
+
+.btn-clear:hover {
+
+
+    background:
+
+        rgba(255,255,255,0.15);
+
+}
+
+
+
+/* ================================
+   FOOTER
+================================ */
+
+
+footer {
+
+
+    text-align:center;
+
+    margin-top:30px;
+
+    color:
+
+    rgba(255,255,255,0.55);
+
+
+    font-size:12px;
+
+
+}
+
+
+
+/* ================================
+   RESPONSIVIDADE
+================================ */
+
+
+@media(max-width:500px){
+
+
+    .login-card {
+
+
+        width:90%;
+
+
+        padding:
+
+        35px 25px;
+
+
+    }
+
+
+
+    .brand-area h1 {
+
+
+        font-size:26px;
+
+
+    }
+
+
+
+    .logo {
+
+
+        width:75px;
+
+        height:75px;
+
+    }
+
+
+}

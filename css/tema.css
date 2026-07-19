@@ -1,0 +1,337 @@
+/* =====================================
+   VARIÁVEIS DO TEMA ESCURO
+===================================== */
+
+
+:root {
+
+
+    --bg-main:
+    #070b14;
+
+
+    --bg-secondary:
+    #0d1628;
+
+
+    --card-bg:
+    rgba(255,255,255,0.08);
+
+
+    --text-main:
+    #ffffff;
+
+
+    --text-secondary:
+    rgba(255,255,255,.65);
+
+
+    --shadow:
+    rgba(0,0,0,.45);
+
+
+    --border:
+    rgba(255,255,255,.12);
+
+
+    --primary:
+    #008cff;
+
+
+    --accent:
+    #00c6ff;
+
+
+}
+
+
+
+
+
+
+
+/* =====================================
+   TEMA CLARO
+===================================== */
+
+
+body.light-mode {
+
+
+    --bg-main:
+    #f4f7fb;
+
+
+
+    --bg-secondary:
+    #ffffff;
+
+
+
+    --card-bg:
+    rgba(255,255,255,.85);
+
+
+
+    --text-main:
+    #101828;
+
+
+
+    --text-secondary:
+    #475467;
+
+
+
+    --shadow:
+    rgba(0,0,0,.15);
+
+
+
+    --border:
+    rgba(0,0,0,.08);
+
+
+
+    --primary:
+    #0066ff;
+
+
+
+    --accent:
+    #00a6ff;
+
+
+}
+
+
+
+
+
+
+
+/* =====================================
+   APLICAÇÃO GLOBAL
+===================================== */
+
+
+body {
+
+
+    background:
+
+    var(--bg-main);
+
+
+
+    color:
+
+    var(--text-main);
+
+
+
+    transition:
+
+    background .4s,
+    color .4s;
+
+
+}
+
+
+
+
+
+/* CARDS */
+
+
+.vehicle-card,
+.dashboard-card,
+.spec-card {
+
+
+    background:
+
+    var(--card-bg);
+
+
+
+    border:
+
+    1px solid var(--border);
+
+
+
+    box-shadow:
+
+    0 20px 40px var(--shadow);
+
+
+
+}
+
+
+
+
+
+
+
+/* TEXTOS */
+
+
+p,
+.description {
+
+
+    color:
+
+    var(--text-secondary);
+
+
+}
+
+
+
+
+
+
+
+/* NAVBAR */
+
+
+.navbar-custom {
+
+
+    background:
+
+    rgba(0,0,0,.35);
+
+
+
+    border-color:
+
+    var(--border);
+
+
+}
+
+
+
+
+body.light-mode .navbar-custom {
+
+
+    background:
+
+    rgba(255,255,255,.75);
+
+
+
+    backdrop-filter:
+
+    blur(15px);
+
+
+}
+
+
+
+
+
+body.light-mode .navbar-custom a,
+body.light-mode .navbar-custom h2 {
+
+
+    color:
+
+    var(--text-main);
+
+
+}
+
+
+
+
+
+
+/* BOTÕES */
+
+
+.theme-button {
+
+
+    background:
+
+    var(--card-bg);
+
+
+}
+
+
+
+.action-button,
+.btn-login,
+.details-button {
+
+
+    box-shadow:
+
+    0 10px 25px var(--shadow);
+
+
+}
+
+
+
+
+
+
+/* INPUTS E ELEMENTOS TRANSPARENTES */
+
+
+body.light-mode .input-group-custom {
+
+
+    background:
+
+    rgba(0,0,0,.05);
+
+
+
+    border-color:
+
+    rgba(0,0,0,.1);
+
+
+}
+
+
+
+body.light-mode input {
+
+
+    color:
+
+    #111;
+
+
+}
+
+
+
+
+/* TRANSIÇÃO GLOBAL */
+
+
+* {
+
+
+    transition:
+
+    background .3s,
+    border .3s,
+    color .3s,
+    box-shadow .3s;
+
+
+}
